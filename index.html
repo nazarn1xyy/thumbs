@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gift Images</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .image-item {
+            text-align: center;
+        }
+        .image-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .image-item p {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gift Images</h1>
+    <div class="image-grid">
+        <!-- Images will be added here -->
+    </div>
+    <script>
+        // Generate image grid
+        const imageGrid = document.querySelector('.image-grid');
+        const images = [
+            "Astral Shard", "BDay Candle", "Berry Box", "Big Year", "Bonded Ring",
+            "Bow Tie", "Bunny Muffin", "Candy Cane", "Cookie Heart", "Crystal Ball",
+            "Cupid Charm", "Desk Calendar", "Diamond Ring", "Durovs Cap", "Easter Egg",
+            "Electric Skull", "Eternal Candle", "Evil Eye", "Flying Broom", "Gem Signet",
+            "Genie Lamp", "Ginger Cookie", "Hanging Star", "Heart Locket", "Heroic Helmet",
+            "Hex Pot", "Holiday Drink", "Homemade Cake", "Hypno Lollipop", "Ion Gem",
+            "Jackinthebox", "Jelly Bunny", "Jester Hat", "Jingle Bells", "Kissed Frog",
+            "Light Sword", "Lol Pop", "Loot Bag", "Love Candle", "Love Potion",
+            "Low Rider", "Lunar Snake", "Lush Bouquet", "Mad Pumpkin", "Magic Potion",
+            "Mini Oscar", "Nail Bracelet", "Neko Helmet", "Party Sparkler", "Perfume Bottle",
+            "Pet Snake", "Plush Pepe", "Precious Peach", "Record Player", "Restless Jar",
+            "Sakura Flower", "Santa Hat", "Scared Cat", "Sharp Tongue", "Signet Ring",
+            "Skull Flower", "Sleigh Bell", "Snake Box", "Snoop Cigar", "Snoop Dogg",
+            "Snow Globe", "Snow Mittens", "Spiced Wine", "Spy Agaric", "Star Notepad",
+            "Swag Bag", "Swiss Watch", "Tama Gadget", "Top Hat", "Toy Bear",
+            "Trapped Heart", "Valentine Box", "Vintage Cigar", "Westside Sign",
+            "Whip Cupcake", "Winter Wreath", "Witch Hat", "Xmas Stocking"
+        ];
+
+        images.forEach(name => {
+            const div = document.createElement('div');
+            div.className = 'image-item';
+            div.innerHTML = `
+                <img src="thumbs/${name}.png" alt="${name}">
+                <p>${name}</p>
+            `;
+            imageGrid.appendChild(div);
+        });
+    </script>
+</body>
+</html>
